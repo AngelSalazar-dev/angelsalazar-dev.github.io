@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { GraduationCap, Monitor, Award } from "lucide-react";
+import Image from "next/image";
 import { useLanguage } from "@/context/LanguageContext";
 import { t } from "@/i18n/translations";
 
@@ -19,7 +20,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Education() {
   const { lang } = useLanguage();
 
-  const educationData: Record<string, { icon: any; year: string; title: string; institution: string; desc: string }[]> = {
+  const educationData: Record<string, { icon: React.ComponentType<{ className?: string }>; year: string; title: string; institution: string; desc: string }[]> = {
     es: [
       {
         icon: GraduationCap,
@@ -141,6 +142,16 @@ export default function Education() {
                   <p className="text-sm text-muted-foreground mt-1">{item.institution}</p>
                 </div>
                 <p className="text-muted-foreground text-sm leading-relaxed font-light">{item.desc}</p>
+                {item.icon === Award && (
+                  <div className="mt-4 relative w-full max-w-md aspect-[1.4/1] overflow-hidden rounded border border-border hover-lift cursor-pointer" onClick={() => window.open("/certificados/cs50.jpeg", "_blank")}>
+                    <Image
+                      src="/certificados/cs50.jpeg"
+                      alt="CS50 Harvard Certificate"
+                      fill
+                      className="object-cover hover:scale-105 transition-transform duration-500"
+                    />
+                  </div>
+                )}
               </div>
             </FadeIn>
           ))}
