@@ -10,11 +10,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ángel Salazar | Desarrollador Full Stack",
-  description: "Desarrollador Full Stack especializado en Next.js, TypeScript y arquitecturas limpias. Creando experiencias digitales desde Tijuana, México.",
+  title: "Ángel Salazar | Estudiante de Ingeniería de Software",
+  description: "Estudiante de Ingeniería de Software apasionado por el desarrollo web, la tecnología y la integración de IA. Creando soluciones digitales desde Tijuana, México.",
+  icons: {
+    icon: "/favicon.svg",
+  },
   openGraph: {
-    title: "Ángel Salazar | Desarrollador Full Stack",
-    description: "Experiencias digitales con Next.js, TypeScript y código limpio.",
+    title: "Ángel Salazar | Estudiante de Ingeniería de Software",
+    description: "Creando soluciones digitales desde Tijuana con pasión por la tecnología.",
     url: "https://angelsalazar.dev",
     siteName: "Ángel Salazar Portfolio",
     locale: "es_MX",
@@ -22,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ángel Salazar | Desarrollador Full Stack",
-    description: "Experiencias digitales con Next.js, TypeScript y código limpio.",
+    title: "Ángel Salazar | Estudiante de Ingeniería de Software",
+    description: "Creando soluciones digitales desde Tijuana con pasión por la tecnología.",
   },
 };
 

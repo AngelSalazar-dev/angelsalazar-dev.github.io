@@ -3,17 +3,15 @@
 import { motion } from "framer-motion";
 import {
   Code2,
-  Palette,
   Braces,
-  Atom,
   Server,
   Database,
   GitBranch,
   Terminal,
-  Layers,
-  Cpu,
   Globe,
-  Settings
+  Binary,
+  Cpu,
+  Bot
 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
 import { t } from "@/i18n/translations";
@@ -35,32 +33,44 @@ export default function Skills() {
   const skillCategories = [
     {
       titleKey: "skills.frontend",
-      icon: Palette,
+      icon: Globe,
       skills: [
-        { name: "Next.js", icon: Atom },
-        { name: "React", icon: Cpu },
-        { name: "TypeScript", icon: Braces },
-        { name: "Tailwind CSS", icon: Globe },
+        { name: "HTML5 & CSS3", icon: Braces },
+        { name: "JavaScript", icon: Code2 },
       ]
     },
     {
       titleKey: "skills.backend",
       icon: Server,
       skills: [
-        { name: "Node.js", icon: Terminal },
-        { name: "MySQL / TiDB", icon: Database },
-        { name: "REST APIs", icon: Settings },
-        { name: "Auth JWT", icon: Layers },
+        { name: "Python (Básico)", icon: Terminal },
+        { name: "SQL", icon: Database },
+        { name: "C", icon: Binary },
+        { name: "Java (Aprendiendo)", icon: Code2 },
       ]
     },
     {
       titleKey: "skills.tools",
-      icon: Code2,
+      icon: GitBranch,
       skills: [
         { name: "Git / GitHub", icon: GitBranch },
-        { name: "Postman", icon: Terminal },
+        { name: "VSCode", icon: Code2 },
+        { name: "Ollama", icon: Cpu },
         { name: "Vercel", icon: Globe },
-        { name: "Linux Bash", icon: Terminal },
+      ]
+    },
+    {
+      titleKey: "skills.ai",
+      icon: Bot,
+      skills: [
+        { name: "OpenCode", icon: Terminal },
+        { name: "Ollama", icon: Cpu },
+        { name: "Prompt Engineering", icon: Code2 },
+        { name: "Groq API", icon: Database },
+        { name: "NVIDIA APIs", icon: Globe },
+        { name: "OpenClaw", icon: Terminal },
+        { name: "Hermes Agent", icon: Cpu },
+        { name: "Claude / Gemini / Qwen", icon: Bot },
       ]
     }
   ];
@@ -78,7 +88,7 @@ export default function Skills() {
           </div>
         </FadeIn>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {skillCategories.map((category, idx) => (
             <FadeIn key={t(lang, category.titleKey)} delay={idx * 0.1}>
               <div className="group p-8 border border-border bg-card hover:border-gold/30 transition-all duration-500">

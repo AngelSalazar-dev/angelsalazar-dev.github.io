@@ -37,7 +37,7 @@ export default function About() {
                       />
                     </div>
                     <h3 className="text-sm uppercase tracking-[0.2em] text-muted-foreground font-medium">Ángel Salazar</h3>
-                    <p className="text-xs text-gold font-medium mt-2 uppercase tracking-wide">Full Stack Developer</p>
+                    <p className="text-xs text-gold font-medium mt-2 uppercase tracking-wide">Estudiante de Ingeniería de Software</p>
                   </div>
                 </div>
               </div>
@@ -58,7 +58,7 @@ export default function About() {
 
               <div className="space-y-6 text-muted-foreground text-lg leading-relaxed font-light">
                 <p>{t(lang, "about.p1")}</p>
-                <p>{t(lang, "about.p2").replace("{tech}", 'Next.js & TypeScript')}</p>
+                <p>{t(lang, "about.p2").replace("{tech}", 'HTML, CSS y JavaScript')}</p>
                 <p>{t(lang, "about.p3").replace("{career}", t(lang, "about.career"))}</p>
 
                 <div className="pt-10 grid grid-cols-2 gap-6">
