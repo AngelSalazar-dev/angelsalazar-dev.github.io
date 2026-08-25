@@ -45,6 +45,8 @@ export default function Skills() {
       skills: [
         { name: "Python (Básico)", icon: Terminal },
         { name: "SQL", icon: Database },
+        { name: "SQLite", icon: Database },
+        { name: "MongoDB", icon: Database },
         { name: "C", icon: Binary },
         { name: "Java (Aprendiendo)", icon: Code2 },
       ]
