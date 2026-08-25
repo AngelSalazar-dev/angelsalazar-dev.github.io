@@ -20,7 +20,6 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 
 const certificates = [
   { key: "cs50", src: "/certificados/cs50.jpeg" },
-  { key: "prepa", src: "/certificados/prepa.png" },
   { key: "pintura", src: "/certificados/pintura.png" },
   { key: "dibujo", src: "/certificados/dibujo.png" },
 ];

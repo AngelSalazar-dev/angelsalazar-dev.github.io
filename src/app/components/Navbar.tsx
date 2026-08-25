@@ -13,8 +13,6 @@ const navLinks = (lang: Language) => [
   { name: t(lang, "nav.ai"), href: "#ai" },
   { name: t(lang, "nav.projects"), href: "#projects" },
   { name: t(lang, "nav.education"), href: "#education" },
-  { name: t(lang, "nav.certificates"), href: "#certificates" },
-  { name: t(lang, "nav.hobbies"), href: "#hobbies" },
   { name: t(lang, "nav.contact"), href: "#contact" },
 ];
 
