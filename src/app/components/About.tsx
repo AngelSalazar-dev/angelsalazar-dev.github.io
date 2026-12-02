@@ -63,10 +63,6 @@ export default function About() {
 
                 <div className="pt-10 grid grid-cols-2 gap-6">
                   <div className="pb-6 border-b border-border">
-                    <p className="text-3xl font-light text-foreground mb-2">20</p>
-                    <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{t(lang, "about.age")}</p>
-                  </div>
-                  <div className="pb-6 border-b border-border">
                     <p className="text-3xl font-light text-foreground mb-2">Tijuana</p>
                     <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">{t(lang, "about.location")}</p>
                   </div>
