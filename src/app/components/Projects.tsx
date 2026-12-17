@@ -22,37 +22,27 @@ export default function Projects() {
   // Links/stack shared by every language; only title and desc are translated.
   const base = [
     { tech: ["Next.js", "TypeScript", "LLM API", "Vercel"], github: "https://github.com/AngelSalazar-dev/NutriFlow_official", live: "https://nutriflow-official.vercel.app", featured: true },
-    { tech: ["TypeScript", "Full-stack", "AI assistant", "i18n"], github: "https://github.com/AngelSalazar-dev/ServiceTrack", live: "https://servicetrack-web.vercel.app", featured: true },
-    { tech: ["Python", "Ollama", "Docker", "CI/CD"], github: "https://github.com/AngelSalazar-dev/Ares-IA", live: "#", featured: false },
     { tech: ["Web design", "AI automation", "EN/ES"], github: "", live: "https://westmarkstudios.com", featured: false },
     { tech: ["JavaScript", "HTML5", "CSS3", "Chrome APIs"], github: "https://github.com/AngelSalazar-dev/Pomodoro-Timer---Chrome-Extension", live: "#", featured: false },
   ];
   const text: Record<string, [string, string][]> = {
     es: [
       ["NutriFlow — Plataforma de nutrición con IA", "Coach de IA con un LLM y cuotas de uso por plan para controlar el costo de la API. Tres planes de suscripción (Free, Elite, Maximum) con funciones por plan y un panel de progreso."],
-      ["ServiceTrack — Registro de actividades con IA", "App full-stack con registro e inicio de sesión, vista de calendario y reportes mensuales con gráficas semanales. Interfaz bilingüe (inglés/español) y asistente de IA integrado."],
-      ["Ares-IA — Agente de IA local", "Agente de IA personal para PC que automatiza flujos de trabajo combinando modelos locales (Ollama) con APIs de modelos en la nube. Contenedor Docker y pipeline de CI/CD."],
       ["Westmark Studios — Estudio de web y automatización con IA", "Estudio que fundé en 2026 para pequeños negocios de Tijuana y San Diego. Aún sin clientes: diseñé el sitio bilingüe, los paquetes de servicio con precios en MXN y USD, y un sitio demo."],
       ["Extensión Chrome — Pomodoro y bloqueo", "Temporizador Pomodoro con bloqueador de sitios web. Proyecto final del curso CS50 de Harvard."],
     ],
     en: [
       ["NutriFlow — AI nutrition platform", "LLM-powered AI coach with per-plan usage quotas to control API costs. Three subscription tiers (Free, Elite, Maximum) with feature gating and a progress dashboard."],
-      ["ServiceTrack — Activity tracker with AI", "Full-stack app with sign-up and login, calendar view, and monthly reports with weekly charts. Bilingual (English/Spanish) interface and an integrated AI assistant."],
-      ["Ares-IA — Local AI agent", "Personal AI agent for PC that automates workflows by combining local models (Ollama) with cloud model APIs. Docker container and CI/CD pipeline."],
       ["Westmark Studios — Web & AI automation studio", "A studio I founded in 2026 for small businesses in Tijuana and San Diego. Pre-revenue: I built the bilingual site, service plans priced in MXN and USD, and a demo client site."],
       ["Chrome Extension — Pomodoro & Blocker", "Pomodoro timer combined with a website blocker. Final project for Harvard's CS50 course."],
     ],
     pt: [
       ["NutriFlow — Plataforma de nutrição com IA", "Coach de IA com LLM e cotas de uso por plano para controlar o custo da API. Três planos de assinatura (Free, Elite, Maximum) com recursos por plano e painel de progresso."],
-      ["ServiceTrack — Registro de atividades com IA", "App full-stack com cadastro e login, calendário e relatórios mensais com gráficos semanais. Interface bilíngue (inglês/espanhol) e assistente de IA integrado."],
-      ["Ares-IA — Agente de IA local", "Agente de IA pessoal para PC que automatiza fluxos de trabalho combinando modelos locais (Ollama) com APIs na nuvem. Docker e pipeline de CI/CD."],
       ["Westmark Studios — Estúdio de web e automação com IA", "Estúdio que fundei em 2026 para pequenos negócios em Tijuana e San Diego. Ainda sem clientes: criei o site bilíngue, planos com preços em MXN e USD e um site demo."],
       ["Extensão Chrome — Pomodoro e bloqueio", "Temporizador Pomodoro com bloqueador de sites. Projeto final do curso CS50 de Harvard."],
     ],
     fr: [
       ["NutriFlow — Plateforme de nutrition avec IA", "Coach IA basé sur un LLM avec quotas d'usage par forfait pour maîtriser le coût de l'API. Trois abonnements (Free, Elite, Maximum) et un tableau de bord de progression."],
-      ["ServiceTrack — Suivi d'activités avec IA", "Application full-stack avec inscription et connexion, calendrier et rapports mensuels avec graphiques hebdomadaires. Interface bilingue (anglais/espagnol) et assistant IA intégré."],
-      ["Ares-IA — Agent IA local", "Agent IA personnel pour PC qui automatise des flux de travail en combinant des modèles locaux (Ollama) et des API cloud. Docker et pipeline CI/CD."],
       ["Westmark Studios — Studio web et automatisation IA", "Studio fondé en 2026 pour les petites entreprises de Tijuana et San Diego. Pas encore de clients : site bilingue, offres tarifées en MXN et USD, et un site de démonstration."],
       ["Extension Chrome — Pomodoro et blocage", "Minuteur Pomodoro combiné à un bloqueur de sites. Projet final du cours CS50 de Harvard."],
     ],
